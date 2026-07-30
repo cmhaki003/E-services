@@ -104,11 +104,6 @@ A default administrator account is included in the SQL file:
 - Email: `admin@eservices.gov`
 - Password: `password`
 
-## Notes
-
-- Passwords are stored securely using PHP password hashing.
-- Prepared statements are used for database queries.
-- The project is designed to be simple, readable, and suitable for a final year Software Engineering project.
 
 ## Future Improvements
 
